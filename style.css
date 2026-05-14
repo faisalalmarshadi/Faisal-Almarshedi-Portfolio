@@ -1,0 +1,92 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.dark-mode {
+    background-color: #1e1e1e;
+    color: #f4f4f4;
+}
+
+nav {
+    background-color: #005f73;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav button {
+    margin-left: 20px;
+    padding: 8px 15px;
+    cursor: pointer;
+    background-color: white;
+    border: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 900px;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+.dark-mode section {
+    background-color: #2b2b2b;
+    border-color: #444;
+}
+
+h1, h2 {
+    color: #005f73;
+    border-bottom: 2px solid #005f73;
+    padding-bottom: 5px;
+}
+
+.dark-mode h1, .dark-mode h2 {
+    color: #94d2bd;
+    border-bottom: 2px solid #94d2bd;
+}
+
+.project-card {
+    border-left: 4px solid #0a9396;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #f1faee;
+}
+
+.dark-mode .project-card {
+    background-color: #3a3a3a;
+    border-left: 4px solid #94d2bd;
+}
+
+ul {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+    section {
+        width: 95%;
+    }
+}
